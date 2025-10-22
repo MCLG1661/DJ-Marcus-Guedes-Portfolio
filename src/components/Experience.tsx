@@ -25,11 +25,10 @@ export const Experience = () => {
                   <span className="text-sm text-muted-foreground mt-1 md:mt-0">Atual</span>
                 </div>
                 
-                <p className="text-lg text-primary font-semibold mb-4">Terê FM</p>
+                <p className="text-lg text-primary font-semibold mb-4">Produção e Apresentação</p>
                 
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Responsável pela produção musical e apresentação de programas, 
-                  conectando com milhares de ouvintes através de uma 
+                  Conectando milhares de ouvintes através de uma 
                   curadoria musical cuidadosa e profissional.
                 </p>
 
