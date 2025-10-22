@@ -70,7 +70,7 @@ export const About = () => {
                   pela música com milhares de ouvintes.
                 </p>
                 <p>
-                  Minha especialidade está em criar experiências sonoras únicas, 
+                  Minha especialidade é criar experiências sonoras únicas, 
                   combinando curadoria musical personalizada com gestão profissional 
                   de eventos.
                 </p>
