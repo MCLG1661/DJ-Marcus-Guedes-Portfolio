@@ -96,8 +96,7 @@ export const Services = () => {
           <Card className="p-8 border-border/50 bg-card/50 backdrop-blur-sm max-w-3xl mx-auto">
             <h3 className="text-2xl font-bold mb-4">Especialista no Público 40+</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Com vasta experiência em diferentes estilos musicais, crio setlists que 
-              ressoam especialmente com o público maduro, combinando clássicos atemporais 
+              Com vasta experiência em diferentes estilos musicais, crio setlists combinando clássicos atemporais 
               com seleções contemporâneas de qualidade. Cada apresentação é cuidadosamente 
               planejada para proporcionar a trilha sonora perfeita para seu evento ou programação.
             </p>
