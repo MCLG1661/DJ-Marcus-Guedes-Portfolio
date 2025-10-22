@@ -29,7 +29,7 @@ export const Experience = () => {
                 
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Responsável pela programação musical e apresentação de programas, 
-                  conectando com milhares de ouvintes diariamente através de uma 
+                  conectando com milhares de ouvintes através de uma 
                   curadoria musical cuidadosa e profissional.
                 </p>
 
@@ -95,7 +95,7 @@ export const Experience = () => {
               <div className="text-center">
                 <div className="text-4xl mb-2">🎵</div>
                 <p className="font-semibold">Clássicos</p>
-                <p className="text-sm text-muted-foreground">Anos 70, 80 e 90</p>
+                <p className="text-sm text-muted-foreground">Anos 70, 80, 90 e 2000</p>
               </div>
               <div className="text-center">
                 <div className="text-4xl mb-2">🎸</div>
@@ -104,7 +104,7 @@ export const Experience = () => {
               </div>
               <div className="text-center">
                 <div className="text-4xl mb-2">🎹</div>
-                <p className="font-semibold">MPB & Samba</p>
+                <p className="font-semibold">MPB</p>
                 <p className="text-sm text-muted-foreground">Raízes Brasileiras</p>
               </div>
             </div>
