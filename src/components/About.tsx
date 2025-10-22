@@ -62,8 +62,8 @@ export const About = () => {
               <h3 className="text-2xl font-bold mb-4">Minha Trajetória</h3>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Com mais de 50 anos de experiência combinada no mundo da música, 
-                  desenvolvi uma carreira sólida como DJ de rádio e eventos.
+                  Com mais de 50 anos de experiência no mundo da música, 
+                  desenvolvi uma carreira sólida como DJ de Clubs, Rádio e Eventos.
                 </p>
                 <p>
                   Atualmente trabalho na Terê FM (Teresópolis - RJ), na Web Rádio IN (Vila Velha - ES), na Real FM (Resende - RJ) e na Web Rádio Vela Show (Cabo Frio - RJ) onde compartilho minha paixão 
