@@ -36,7 +36,7 @@ export const About = () => {
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Especialização</h3>
                   <p className="text-muted-foreground">
-                    DJ de Rádio e Eventos, com foco em criar experiências sonoras únicas
+                    DJ de Clubs, Rádio e Eventos, com foco em criar experiências sonoras únicas
                   </p>
                 </div>
               </div>
