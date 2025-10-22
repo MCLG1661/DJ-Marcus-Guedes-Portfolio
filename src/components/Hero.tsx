@@ -50,7 +50,7 @@ export const Hero = () => {
             <div className="p-6 rounded-xl border border-border/50 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all">
               <Radio className="w-8 h-8 text-primary mx-auto mb-3" />
               <p className="text-2xl font-bold">DJ de Rádio</p>
-              <p className="text-sm text-muted-foreground mt-1">Terê FM</p>
+              <p className="text-sm text-muted-foreground mt-1">Produção e Apresentação</p>
             </div>
             <div className="p-6 rounded-xl border border-border/50 bg-card/50 backdrop-blur-sm hover:border-secondary/50 transition-all">
               <Music className="w-8 h-8 text-secondary mx-auto mb-3" />
