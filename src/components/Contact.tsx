@@ -21,7 +21,7 @@ export const Contact = () => {
             <div className="text-center space-y-4">
               <h3 className="text-2xl font-bold">DJ Marcus Guedes</h3>
               <p className="text-muted-foreground">
-                Entre em contato para orçamentos ou informações sobre disponibilidade
+                Entre em contato para orçamentos, parcerias ou informações sobre disponibilidade
               </p>
             </div>
 
