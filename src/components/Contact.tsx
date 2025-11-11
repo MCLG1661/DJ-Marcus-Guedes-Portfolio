@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Mail, MapPin, Linkedin } from "lucide-react";
+import { Mail, MapPin, Linkedin, Instagram, Phone } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 export const Contact = () => {
@@ -51,6 +51,44 @@ export const Contact = () => {
                     <div className="flex-1">
                       <p className="font-semibold mb-1">LinkedIn</p>
                       <p className="text-sm text-muted-foreground">Conecte-se profissionalmente</p>
+                    </div>
+                  </div>
+                </Card>
+              </a>
+
+              <a
+                href="https://instagram.com/mclguedesdj"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group"
+              >
+                <Card className="p-6 border-border/50 bg-background/50 hover:border-primary/50 transition-all hover:shadow-lg cursor-pointer">
+                  <div className="flex items-center gap-4">
+                    <div className="p-3 rounded-lg bg-primary/10 border border-primary/20 group-hover:bg-primary/20 transition-colors">
+                      <Instagram className="w-6 h-6 text-primary" />
+                    </div>
+                    <div className="flex-1">
+                      <p className="font-semibold mb-1">Instagram</p>
+                      <p className="text-sm text-muted-foreground">@mclguedesdj</p>
+                    </div>
+                  </div>
+                </Card>
+              </a>
+
+              <a
+                href="https://wa.me/5521966527453"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group"
+              >
+                <Card className="p-6 border-border/50 bg-background/50 hover:border-primary/50 transition-all hover:shadow-lg cursor-pointer">
+                  <div className="flex items-center gap-4">
+                    <div className="p-3 rounded-lg bg-primary/10 border border-primary/20 group-hover:bg-primary/20 transition-colors">
+                      <Phone className="w-6 h-6 text-primary" />
+                    </div>
+                    <div className="flex-1">
+                      <p className="font-semibold mb-1">WhatsApp</p>
+                      <p className="text-sm text-muted-foreground">(21) 96652-7453</p>
                     </div>
                   </div>
                 </Card>
