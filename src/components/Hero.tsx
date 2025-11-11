@@ -33,10 +33,11 @@ export const Hero = () => {
 
           {/* Subtitle with gradient */}
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto">
-            🎧 Sólida experiência em{" "}
+            🎧{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent font-semibold">
-              Eventos & Rádio & Club DJ
+              Rádio & Club DJ
             </span>
+            {" "}com sólida experiência em Eventos
           </p>
 
           {/* Description */}
