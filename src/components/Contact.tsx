@@ -1,8 +1,19 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Mail, MapPin, Linkedin } from "lucide-react";
+import { useToast } from "@/hooks/use-toast";
 
 export const Contact = () => {
+  const { toast } = useToast();
+
+  const copyEmail = () => {
+    navigator.clipboard.writeText('mclguedes.dj@gmail.com');
+    toast({
+      title: "E-mail copiado!",
+      description: "mclguedes.dj@gmail.com foi copiado para a área de transferência.",
+    });
+  };
+
   return (
     <section id="contato" className="py-20 px-4 bg-muted/20">
       <div className="container mx-auto max-w-4xl">
@@ -63,10 +74,10 @@ export const Contact = () => {
                 <Button 
                   variant="hero" 
                   size="lg"
-                  onClick={() => window.open('https://www.linkedin.com/in/dj-marcus-guedes-59b4391ab/', '_blank')}
+                  onClick={copyEmail}
                 >
-                  <Linkedin className="w-5 h-5 mr-2" />
-                  Conectar no LinkedIn
+                  <Mail className="w-5 h-5 mr-2" />
+                  Revelar E-mail
                 </Button>
                 <Button 
                   variant="outline" 
