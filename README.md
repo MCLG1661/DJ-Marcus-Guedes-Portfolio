@@ -1,73 +1,167 @@
-# Welcome to your Lovable project
+# 🎧 DJ Marcus Guedes
 
-## Project info
+*Official DJ Portfolio • 50 Years on the Dancefloor*
 
-**URL**: https://lovable.dev/projects/5c060679-2f3e-4043-9c7c-f436051fbab2
+DJ, curador musical e profissional de entretenimento com uma trajetória construída ao longo de décadas entre **clubes, rádios, festas, eventos corporativos e apresentações nacionais e internacionais**.
 
-## How can I edit this code?
+Este projeto funciona como meu **portfólio digital**, reunindo trajetória, identidade musical, experiências, referências e canais de contato profissional.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## 🎶 Sobre
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/5c060679-2f3e-4043-9c7c-f436051fbab2) and start prompting.
+Minha relação com a música começou ainda nos anos 1970 e atravessou diferentes gerações, estilos e transformações da pista.
+Ao longo dessa trajetória, atuei em clubes, festas, eventos e projetos de rádio, desenvolvendo uma identidade musical baseada em **curadoria, leitura de pista e conexão com diferentes públicos**.
+Minha atuação combina experiência clássica de DJ com uma visão contemporânea de música, tecnologia e entretenimento.
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🎛️ Identidade Musical
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Meu repertório transita por diferentes estilos e momentos da música, com especial atenção para :
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- 🪩 Disco & Funk
+- 🎹 70s / 80s / 90s
+- 🎧 Flashback
+- 🏠 House Music
+- 🌍 Afro House
+- 🎶 Pop & Dance
+- 💿 Classic Dance Music
 
-Follow these steps:
+A proposta de cada apresentação é construída de acordo com o público, ambiente e conceito do evento.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 📻 Rádio
 
-# Step 3: Install the necessary dependencies.
-npm i
+A rádio também faz parte da minha trajetória profissional.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+Experiências incluem participação e atuação em projetos relacionados a :
+
+- Jovem Pan Rio
+- Transamérica Rio
+- Rádio Cidade
+- Globo FM
+- Multishow
+- RPC FM
+- 93.9 Nova Real FM Resende
+- Web Rádio In
+- 93,7 Terê FM
+
+A experiência em rádio contribuiu diretamente para minha formação em **curadoria musical, programação, comunicação e construção de narrativa através da música**.
+
+---
+
+## 🌎 Experiência
+
+Ao longo da carreira, participei de eventos e apresentações em diferentes cidades e ambientes.
+
+Brasil
+
+Rio de Janeiro • São Paulo • Curitiba • Joinville • Teresópolis • Itaipava • Resende • Rio das Ostras • Volta Redonda • Caratinga
+
+Internacional
+
+Cidade do México • Cabo San Lucas • Miami
+
+---
+
+## 🏟️ Clubes, Eventos & Residências
+
+Entre diferentes experiências ao longo da trajetória estão apresentações e projetos em espaços como :
+
+- Ki Lounge
+- El Turf
+- Mikunus
+- Cozumel
+- Marius
+- Guinú
+- Slavia
+- Hotel Higino
+- Kalss
+- FEST
+- Madam Marye
+
+Além de festas privadas, eventos corporativos e projetos especiais.
+
+---
+
+## 🎚️ Conceito de Performance
+
+Minha abordagem como DJ parte de três elementos principais :
+
+**Curadoria → Leitura de Pista → Construção de Energia**
+
+Mais do que simplesmente executar uma sequência de músicas, cada set busca criar uma jornada.
+
+```text
+Ambiente
+   ↓
+Leitura do Público
+   ↓
+Seleção Musical
+   ↓
+Construção de Groove
+   ↓
+Progressão de Energia
+   ↓
+Experiência
 ```
+---
 
-**Edit a file directly in GitHub**
+## 🎵 Projetos Musicais
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Além das apresentações, desenvolvo projetos voltados à curadoria musical e experiências temáticas.
 
-**Use GitHub Codespaces**
+Entre eles :
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+🪩 Flashback
 
-## What technologies are used for this project?
+Sets e programas dedicados às principais pistas das décadas de 70, 80 e 90.
 
-This project is built with:
+🌍 Afro House
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Seleções contemporâneas combinando House Music, ritmos africanos e elementos orgânicos.
 
-## How can I deploy this project?
+🎧 Na Vibe Pra Curtir
 
-Simply open [Lovable](https://lovable.dev/projects/5c060679-2f3e-4043-9c7c-f436051fbab2) and click on Share -> Publish.
+Conceito de programa musical baseado em curadoria, repertório e experiências de pista.
 
-## Can I connect a custom domain to my Lovable project?
+🕺 Danceteria
 
-Yes, you can!
+Projeto de evento voltado principalmente ao público que viveu intensamente a cultura das grandes pistas e danceterias.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## 🌐 Portfolio Online
+
+Este projeto foi desenvolvido como um portfolio digital interativo, permitindo apresentar minha trajetória artística de maneira visual e acessível.
+
+🔗 Acesse o portfolio online : 
+
+DJ Marcus Guedes — Official Portfolio
+
+💼 Booking & Eventos
+
+Disponível para :
+
+Festas e eventos privados
+Eventos corporativos
+Clubs
+Festas Flashback
+Eventos 40+ / 50+
+House & Afro House
+Projetos especiais
+Curadoria musical
+Rádio e mídia
+
+---
+
+##📩 Contato
+
+DJ Marcus Guedes
+
+📧 E-mail: marcusguedes@primeperformancedigital.com.br
+
+💼 LinkedIn : https://www.linkedin.com/in/dj-marcus-guedes-59b4391ab/
+
