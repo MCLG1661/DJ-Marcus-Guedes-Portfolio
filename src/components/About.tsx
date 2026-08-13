@@ -67,7 +67,7 @@ export const About = () => {
                 </p>
                 <p>
                   Atualmente trabalho na Terê FM (Teresópolis - RJ), na Web Rádio IN (Vila Velha - ES), na Real FM (Resende - RJ) onde compartilho minha paixão 
-                  pela música com milhares de ouvintes.
+                  pela música com milhares de ouvintes. 
                 </p>
                 <p>
                   Minha especialidade é criar experiências sonoras únicas, 
