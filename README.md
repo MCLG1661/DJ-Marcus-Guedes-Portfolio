@@ -134,6 +134,12 @@ Projeto de evento voltado principalmente ao público que viveu intensamente a cu
 
 ---
 
+## 🖥️ Preview
+
+<img width="1920" height="1080" alt="Captura de tela 2026-08-13 115313" src="https://github.com/user-attachments/assets/e5a7b5e2-ac14-4596-ac01-01c1bc6d7cdc" />
+
+---
+
 ## 🌐 Portfolio Online
 
 Este projeto foi desenvolvido como um portfolio digital interativo, permitindo apresentar minha trajetória artística de maneira visual e acessível.
