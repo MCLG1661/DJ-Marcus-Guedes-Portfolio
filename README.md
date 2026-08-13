@@ -140,7 +140,7 @@ Este projeto foi desenvolvido como um portfolio digital interativo, permitindo a
 
 🔗 Acesse o portfolio online : 
 
-DJ Marcus Guedes — Official Portfolio
+DJ Marcus Guedes — Official Portfolio : https://djmarcus-portf.lovable.app/
 
 💼 Booking & Eventos
 
@@ -164,7 +164,7 @@ DJ Marcus Guedes
 
 📧 E-mail: mclguedes.dj@gmail.com 
 
-💼 LinkedIn : https://www.linkedin.com/in/dj-marcus-guedes-59b4391ab/
+💼 LinkedIn : https://www.linkedin.com/in/dj-marcus-guedes-59b4391ab/ 
 
 ---
 
