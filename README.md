@@ -181,7 +181,9 @@ O site foi desenvolvido utilizando :
 
 A tecnologia é utilizada como suporte à apresentação digital do trabalho artístico.
 
-🚀 Desenvolvimento
+---
+
+## 🚀 Desenvolvimento
 
 Para executar localmente :
 
