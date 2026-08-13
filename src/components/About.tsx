@@ -66,7 +66,7 @@ export const About = () => {
                   desenvolvi uma carreira sólida como DJ de Clubs, Rádio e Eventos.
                 </p>
                 <p>
-                  Atualmente trabalho na Terê FM (Teresópolis - RJ), na Web Rádio IN (Vila Velha - ES), na Real FM (Resende - RJ) onde compartilho minha paixão 
+                  Atualmente trabalho na Terê FM (Teresópolis - RJ), na Web Rádio IN (Vila Velha - ES) e na Real FM (Resende - RJ) onde compartilho minha paixão 
                   pela música com milhares de ouvintes. 
                 </p>
                 <p>
