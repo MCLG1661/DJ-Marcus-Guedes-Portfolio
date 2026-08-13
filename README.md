@@ -140,7 +140,7 @@ Este projeto foi desenvolvido como um portfolio digital interativo, permitindo a
 
 🔗 Acesse o portfolio online : 
 
-DJ Marcus Guedes — Official Portfolio : https://djmarcus-portf.lovable.app/
+[DJ Marcus Guedes — Official Portfolio : https://djmarcus-portf.lovable.app/](https://portfolio-update-buddy.lovable.app/)
 
 💼 Booking & Eventos
 
