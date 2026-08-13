@@ -1,5 +1,6 @@
 # 🎧 DJ Marcus Guedes
 
+*Portfólio oficial do DJ Marcus Guedes — 50 anos de pista*
 *Official DJ Portfolio • 50 Years on the Dancefloor*
 
 DJ, curador musical e profissional de entretenimento com uma trajetória construída ao longo de décadas entre **clubes, rádios, festas, eventos corporativos e apresentações nacionais e internacionais**.
