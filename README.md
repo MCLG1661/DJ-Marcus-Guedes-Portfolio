@@ -162,7 +162,41 @@ Rádio e mídia
 
 DJ Marcus Guedes
 
-📧 E-mail: marcusguedes@primeperformancedigital.com.br
+📧 E-mail: mclguedes.dj@gmail.com 
 
 💼 LinkedIn : https://www.linkedin.com/in/dj-marcus-guedes-59b4391ab/
 
+---
+
+## 🛠️ Tecnologia do Portfolio
+
+O site foi desenvolvido utilizando :
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- Lovable
+
+A tecnologia é utilizada como suporte à apresentação digital do trabalho artístico.
+
+🚀 Desenvolvimento
+
+Para executar localmente :
+
+```bash
+git clone https://github.com/MCLG1661/DJ_Marcus_Guedes_Portfolio.git
+```
+
+```bash
+cd DJ_Marcus_Guedes_Portfolio
+```
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
