@@ -142,8 +142,9 @@ Este projeto foi desenvolvido como um portfolio digital interativo, permitindo a
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Acessar_Site-2ea44f)](https://djmarcus-portf.lovable.app/)
 
+---
 
-💼 Booking & Eventos
+## 💼 Booking & Eventos
 
 Disponível para :
 
