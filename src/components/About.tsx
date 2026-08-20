@@ -47,10 +47,16 @@ export const About = () => {
                 <div className="p-3 rounded-lg bg-accent/10 border border-accent/20">
                   <Users className="w-6 h-6 text-accent" />
                 </div>
-                <div>
-                  <h3 className="text-xl font-semibold mb-2">Curadoria Musical & Experiência</h3>
-                  <p className="text-muted-foreground">
+                <div className="space-y-3">
+                  <h3 className="text-xl font-semibold">Curadoria Musical & Experiência</h3>
+                  <p className="text-muted-foreground leading-relaxed">
                     Com uma trajetória construída entre pistas, rádios, clubs e eventos, desenvolvo uma curadoria musical que combina clássicos atemporais, referências que marcaram gerações e seleções contemporâneas.
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Cada set é pensado de acordo com o perfil do público, o ambiente e o momento do evento, criando uma experiência musical envolvente e com identidade própria.
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Com forte conexão com o público 40+, minha proposta vai além de revisitar grandes músicas: é criar uma trilha sonora capaz de despertar memórias, conectar gerações e manter a pista viva.
                   </p>
                 </div>
               </div>
