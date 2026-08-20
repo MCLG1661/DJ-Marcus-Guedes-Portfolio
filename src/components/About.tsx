@@ -48,12 +48,15 @@ export const About = () => {
                   <Users className="w-6 h-6 text-accent" />
                 </div>
                 <div className="space-y-3">
-                  <h3 className="text-xl font-semibold">Música que Conecta Gerações</h3>
+                  <h3 className="text-xl font-semibold">Curadoria Musical & Experiência</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Com ampla experiência em diferentes estilos e décadas, desenvolvo setlists que combinam clássicos atemporais, músicas que marcaram gerações e seleções contemporâneas, sempre respeitando o perfil de cada público e evento.
+                    Com uma trajetória construída entre pistas, rádios, clubs e eventos, desenvolvo uma curadoria musical que combina clássicos atemporais, referências que marcaram gerações e seleções contemporâneas.
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    Minha forte conexão com o público 40+ se traduz em uma leitura apurada de pista e repertório, sem limitar a experiência a uma única geração. Cada apresentação é construída para criar identificação, emoção e energia, transformando a música na trilha sonora de momentos memoráveis.
+                    Cada set é pensado de acordo com o perfil do público, o ambiente e o momento do evento, criando uma experiência musical envolvente e com identidade própria.
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Com forte conexão com o público 40+, minha proposta vai além de revisitar grandes músicas: é criar uma trilha sonora capaz de despertar memórias, conectar gerações e manter a pista viva.
                   </p>
                 </div>
               </div>
