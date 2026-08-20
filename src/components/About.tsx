@@ -48,9 +48,9 @@ export const About = () => {
                   <Users className="w-6 h-6 text-accent" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Público-Alvo</h3>
+                  <h3 className="text-xl font-semibold mb-2">Curadoria Musical & Experiência</h3>
                   <p className="text-muted-foreground">
-                    Especialista no público 40+, com vasta experiência em diferentes estilos musicais
+                    Com uma trajetória construída entre pistas, rádios, clubs e eventos, desenvolvo uma curadoria musical que combina clássicos atemporais, referências que marcaram gerações e seleções contemporâneas.
                   </p>
                 </div>
               </div>
