@@ -62,21 +62,13 @@ export const About = () => {
               <h3 className="text-2xl font-bold mb-4">Minha Trajetória</h3>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Com mais de 50 anos de experiência no mundo da música, 
-                  desenvolvi uma carreira sólida como DJ de Clubs, Rádio e Eventos.
+                  Com mais de 50 anos de trajetória na música, construí uma carreira que atravessa diferentes gerações, atuando como DJ em clubs, rádios e eventos, sempre com a música como instrumento de conexão e criação de experiências.
                 </p>
                 <p>
-                  Atualmente trabalho na Terê FM (Teresópolis - RJ), na Web Rádio IN (Vila Velha - ES) e na Real FM (Resende - RJ) onde compartilho minha paixão 
-                  pela música com milhares de ouvintes. 
+                  Atualmente, integro a programação da Terê FM - Na Vibe Pra Curtir (Teresópolis/RJ), Web Rádio IN - Remember (Vila Velha/ES) e Real FM - Beat Goes On (Resende/RJ), levando minha curadoria musical a diferentes públicos e mantendo viva uma relação com o rádio que faz parte da minha história profissional.
                 </p>
                 <p>
-                  Minha especialidade é criar experiências sonoras únicas, 
-                  combinando curadoria musical personalizada com gestão profissional 
-                  de eventos.
-                </p>
-                <p>
-                  Especialista em público 40+, trago as melhores 
-                  seleções musicais que conectam gerações e criam momentos inesquecíveis.
+                  Minha atuação combina experiência de pista, curadoria musical personalizada e gestão profissional de eventos, com repertórios desenvolvidos de acordo com o perfil de cada público e ocasião. Com forte especialização no público 40+, crio experiências que unem clássicos, tendências e diferentes gerações, transformando cada apresentação em uma experiência musical única e memorável.
                 </p>
               </div>
 
