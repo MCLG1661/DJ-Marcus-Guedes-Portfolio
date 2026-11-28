@@ -6,7 +6,7 @@ DJ, curador musical e profissional de entretenimento com uma trajetória constru
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Acessar_Site-2ea44f)](https://djmarcus-portf.lovable.app/)
 
-## English overview
+## English Overview
 
 The professional portfolio of DJ and music curator Marcus Guedes. It documents five decades of work across clubs, radio, private events, and corporate events in Brazil and abroad.
 
