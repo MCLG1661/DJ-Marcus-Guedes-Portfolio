@@ -6,12 +6,21 @@ import { useToast } from "@/hooks/use-toast";
 export const Contact = () => {
   const { toast } = useToast();
 
-  const copyEmail = () => {
-    navigator.clipboard.writeText('mclguedes.dj@gmail.com');
-    toast({
-      title: "E-mail copiado!",
-      description: "mclguedes.dj@gmail.com foi copiado para a área de transferência.",
-    });
+  const email = "mclguedes.dj@gmail.com";
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(email);
+      toast({
+        title: "E-mail copiado!",
+        description: email,
+      });
+    } catch {
+      toast({
+        title: "Não foi possível copiar o e-mail",
+        description: `Anote o endereço ou digite-o no seu aplicativo de e-mail: ${email}`,
+      });
+    }
   };
 
   return (
@@ -115,7 +124,7 @@ export const Contact = () => {
                   onClick={copyEmail}
                 >
                   <Mail className="w-5 h-5 mr-2" />
-                  Revelar E-mail
+                  Copiar e-mail
                 </Button>
                 <Button 
                   variant="outline" 
