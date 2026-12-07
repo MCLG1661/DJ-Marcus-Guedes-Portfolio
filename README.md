@@ -4,7 +4,7 @@
 
 DJ, curador musical e profissional de entretenimento com uma trajetória construída ao longo de cinco décadas entre **clubes, rádios, festas, eventos privados e corporativos, no Brasil e no exterior**.
 
-[![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-Acessar_Site-2ea44f)](https://djmarcus-portf.lovable.app/)
+[![Portfolio](docs/badges/badge-ab56ed12cbf35e1d1cb9.svg)](https://djmarcus-portf.lovable.app/)
 
 ## English Overview
 
