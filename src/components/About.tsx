@@ -1,13 +1,15 @@
+import { useLanguage } from "@/i18n/LanguageContext";
 import { Card } from "@/components/ui/card";
 import { MapPin, Award, Users } from "lucide-react";
 
 export const About = () => {
+  const { t } = useLanguage();
   return (
     <section id="sobre" className="py-20 px-4">
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Sobre Mim
+            {t("Sobre Mim")}
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto"></div>
         </div>
@@ -20,9 +22,9 @@ export const About = () => {
                   <MapPin className="w-6 h-6 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Localização</h3>
+                  <h3 className="text-xl font-semibold mb-2">{t("Localização")}</h3>
                   <p className="text-muted-foreground">
-                    Rio de Janeiro, RJ - Brasil
+                    {t("Rio de Janeiro, RJ - Brasil")}
                   </p>
                 </div>
               </div>
@@ -34,9 +36,9 @@ export const About = () => {
                   <Award className="w-6 h-6 text-secondary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Especialização</h3>
+                  <h3 className="text-xl font-semibold mb-2">{t("Especialização")}</h3>
                   <p className="text-muted-foreground">
-                    DJ de Clubs, Rádio e Eventos, com foco em criar experiências sonoras únicas
+                    {t("DJ de Clubs, Rádio e Eventos, com foco em criar experiências sonoras únicas")}
                   </p>
                 </div>
               </div>
@@ -48,15 +50,15 @@ export const About = () => {
                   <Users className="w-6 h-6 text-accent" />
                 </div>
                 <div className="space-y-3">
-                  <h3 className="text-xl font-semibold">Curadoria Musical & Experiência</h3>
+                  <h3 className="text-xl font-semibold">{t("Curadoria Musical & Experiência")}</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Com uma trajetória construída entre pistas, rádios, clubs e eventos, desenvolvo uma curadoria musical que combina clássicos atemporais, referências que marcaram gerações e seleções contemporâneas.
+                    {t("Com uma trajetória construída entre pistas, rádios, clubs e eventos, desenvolvo uma curadoria musical que combina clássicos atemporais, referências que marcaram gerações e seleções contemporâneas.")}
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    Cada set é pensado de acordo com o perfil do público, o ambiente e o momento do evento, criando uma experiência musical envolvente e com identidade própria.
+                    {t("Cada set é pensado de acordo com o perfil do público, o ambiente e o momento do evento, criando uma experiência musical envolvente e com identidade própria.")}
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    Com forte conexão com o público 40+, minha proposta vai além de revisitar grandes músicas: é criar uma trilha sonora capaz de despertar memórias, conectar gerações e manter a pista viva.
+                    {t("Com forte conexão com o público 40+, minha proposta vai além de revisitar grandes músicas: é criar uma trilha sonora capaz de despertar memórias, conectar gerações e manter a pista viva.")}
                   </p>
                 </div>
               </div>
@@ -65,22 +67,22 @@ export const About = () => {
 
           <div className="space-y-6">
             <Card className="p-8 border-border/50 bg-card/50 backdrop-blur-sm">
-              <h3 className="text-2xl font-bold mb-4">Minha Trajetória</h3>
+              <h3 className="text-2xl font-bold mb-4">{t("Minha Trajetória")}</h3>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Com mais de 50 anos de trajetória na música, construí uma carreira que atravessa diferentes gerações, atuando como DJ em clubs, rádios e eventos, sempre com a música como instrumento de conexão e criação de experiências.
+                  {t("Com mais de 50 anos de trajetória na música, construí uma carreira que atravessa diferentes gerações, atuando como DJ em clubs, rádios e eventos, sempre com a música como instrumento de conexão e criação de experiências.")}
                 </p>
                 <p>
-                  Atualmente, integro a programação da Terê FM - Na Vibe Pra Curtir (Teresópolis/RJ), Web Rádio IN - Remember (Vila Velha/ES) e Real FM - Beat Goes On (Resende/RJ), levando minha curadoria musical a diferentes públicos e mantendo viva uma relação com o rádio que faz parte da minha história profissional.
+                  {t("Atualmente, integro a programação da Terê FM - Na Vibe Pra Curtir (Teresópolis/RJ), Web Rádio IN - Remember (Vila Velha/ES) e Real FM - Beat Goes On (Resende/RJ), levando minha curadoria musical a diferentes públicos e mantendo viva uma relação com o rádio que faz parte da minha história profissional.")}
                 </p>
                 <p>
-                  Minha atuação combina experiência de pista, curadoria musical personalizada e gestão profissional de eventos, com repertórios desenvolvidos de acordo com o perfil de cada público e ocasião. Com forte especialização no público 40+, crio experiências que unem clássicos, tendências e diferentes gerações, transformando cada apresentação em uma experiência musical única e memorável.
+                  {t("Minha atuação combina experiência de pista, curadoria musical personalizada e gestão profissional de eventos, com repertórios desenvolvidos de acordo com o perfil de cada público e ocasião. Com forte especialização no público 40+, crio experiências que unem clássicos, tendências e diferentes gerações, transformando cada apresentação em uma experiência musical única e memorável.")}
                 </p>
               </div>
 
               <div className="mt-8 pt-6 border-t border-border/50">
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-muted-foreground">Conecte-se:</span>
+                  <span className="text-sm text-muted-foreground">{t("Conecte-se:")}</span>
                   <a 
                     href="https://www.linkedin.com/in/dj-marcus-guedes-59b4391ab/" 
                     target="_blank" 

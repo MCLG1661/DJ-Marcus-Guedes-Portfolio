@@ -1,30 +1,32 @@
+import { useLanguage } from "@/i18n/LanguageContext";
 import { Card } from "@/components/ui/card";
 import { Radio, Calendar, ListMusic, Sparkles } from "lucide-react";
 
 export const Services = () => {
+  const { t } = useLanguage();
   const services = [
     {
       icon: Radio,
-      title: "DJ de Rádio",
-      description: "Programação musical profissional para rádios, com curadoria especializada e conexão com o público.",
+      title: t("DJ de Rádio"),
+      description: t("Programação musical profissional para rádios, com curadoria especializada e conexão com o público."),
       color: "primary",
     },
     {
       icon: Calendar,
-      title: "Gestão de Eventos",
-      description: "Planejamento e execução completa de eventos, garantindo uma experiência memorável para todos os convidados.",
+      title: t("Gestão de Eventos"),
+      description: t("Planejamento e execução completa de eventos, garantindo uma experiência memorável para todos os convidados."),
       color: "secondary",
     },
     {
       icon: ListMusic,
-      title: "Curadoria de Playlists",
-      description: "Criação de playlists personalizadas para diferentes ocasiões, ambientes e perfis de público.",
+      title: t("Curadoria de Playlists"),
+      description: t("Criação de playlists personalizadas para diferentes ocasiões, ambientes e perfis de público."),
       color: "accent",
     },
     {
       icon: Sparkles,
-      title: "Experiências Sonoras",
-      description: "Desenvolvimento de ambientações musicais únicas que criam atmosferas especiais e envolventes.",
+      title: t("Experiências Sonoras"),
+      description: t("Desenvolvimento de ambientações musicais únicas que criam atmosferas especiais e envolventes."),
       color: "primary",
     },
   ];
@@ -58,11 +60,11 @@ export const Services = () => {
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Serviços
+            {t("Serviços")}
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto mb-6"></div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Oferecendo soluções musicais completas para rádio, eventos e experiências personalizadas
+            {t("Oferecendo soluções musicais completas para rádio, eventos e experiências personalizadas")}
           </p>
         </div>
 
@@ -94,11 +96,9 @@ export const Services = () => {
 
         <div className="mt-12 text-center">
           <Card className="p-8 border-border/50 bg-card/50 backdrop-blur-sm max-w-3xl mx-auto">
-            <h3 className="text-2xl font-bold mb-4">Especialista no Público 40+</h3>
+            <h3 className="text-2xl font-bold mb-4">{t("Especialista no Público 40+")}</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Com vasta experiência em diferentes estilos musicais, crio setlists combinando clássicos atemporais 
-              com seleções contemporâneas de qualidade. Cada apresentação é cuidadosamente 
-              planejada para proporcionar a trilha sonora perfeita para seu evento ou programação.
+              {t("Com vasta experiência em diferentes estilos musicais, crio setlists combinando clássicos atemporais com seleções contemporâneas de qualidade. Cada apresentação é cuidadosamente planejada para proporcionar a trilha sonora perfeita para seu evento ou programação.")}
             </p>
           </Card>
         </div>

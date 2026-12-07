@@ -1,9 +1,11 @@
+import { useLanguage } from "@/i18n/LanguageContext";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Mail, MapPin, Linkedin, Instagram, Phone } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 export const Contact = () => {
+  const { t } = useLanguage();
   const { toast } = useToast();
 
   const email = "mclguedes.dj@gmail.com";
@@ -12,13 +14,13 @@ export const Contact = () => {
     try {
       await navigator.clipboard.writeText(email);
       toast({
-        title: "E-mail copiado!",
+        title: t("E-mail copiado!"),
         description: email,
       });
     } catch {
       toast({
-        title: "Não foi possível copiar o e-mail",
-        description: `Anote o endereço ou digite-o no seu aplicativo de e-mail: ${email}`,
+        title: t("Não foi possível copiar o e-mail"),
+        description: `${t("Anote o endereço ou digite-o no seu aplicativo de e-mail:")} ${email}`,
       });
     }
   };
@@ -28,11 +30,11 @@ export const Contact = () => {
       <div className="container mx-auto max-w-4xl">
         <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Entre em Contato
+            {t("Entre em Contato")}
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto mb-6"></div>
           <p className="text-lg text-muted-foreground">
-            Vamos criar juntos a trilha sonora perfeita para seu evento ou projeto
+            {t("Vamos criar juntos a trilha sonora perfeita para seu evento ou projeto")}
           </p>
         </div>
 
@@ -41,7 +43,7 @@ export const Contact = () => {
             <div className="text-center space-y-4">
               <h3 className="text-2xl font-bold">DJ Marcus Guedes</h3>
               <p className="text-muted-foreground">
-                Entre em contato para orçamentos ou informações sobre disponibilidade
+                {t("Entre em contato para orçamentos ou informações sobre disponibilidade")}
               </p>
             </div>
 
@@ -59,7 +61,7 @@ export const Contact = () => {
                     </div>
                     <div className="flex-1">
                       <p className="font-semibold mb-1">LinkedIn</p>
-                      <p className="text-sm text-muted-foreground">Conecte-se profissionalmente</p>
+                      <p className="text-sm text-muted-foreground">{t("Conecte-se profissionalmente")}</p>
                     </div>
                   </div>
                 </Card>
@@ -109,7 +111,7 @@ export const Contact = () => {
                     <MapPin className="w-6 h-6 text-secondary" />
                   </div>
                   <div className="flex-1">
-                    <p className="font-semibold mb-1">Localização</p>
+                    <p className="font-semibold mb-1">{t("Localização")}</p>
                     <p className="text-sm text-muted-foreground">Rio de Janeiro, RJ</p>
                   </div>
                 </div>
@@ -124,21 +126,21 @@ export const Contact = () => {
                   onClick={copyEmail}
                 >
                   <Mail className="w-5 h-5 mr-2" />
-                  Copiar e-mail
+                  {t("Copiar e-mail")}
                 </Button>
                 <Button 
                   variant="outline" 
                   size="lg"
                   onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                 >
-                  Voltar ao Topo
+                  {t("Voltar ao Topo")}
                 </Button>
               </div>
             </div>
 
             <div className="text-center pt-6">
               <p className="text-sm text-muted-foreground">
-                🎧 Criando experiências sonoras únicas | Especialista no público 40+ | DJ de Rádio e Eventos
+                {t("🎧 Criando experiências sonoras únicas | Especialista no público 40+ | DJ de Rádio e Eventos")}
               </p>
             </div>
           </div>
